@@ -1,0 +1,8 @@
+{
+  "project": "taskly",
+  "modules": [
+    { "id": "auth", "title": "Đăng nhập", "status": "todo", "doc": "docs/features/auth.md", "code": [] },
+    { "id": "workspace-and-members", "title": "Workspace, mời member", "status": "todo", "doc": "docs/features/workspace-and-members.md", "code": [] },
+    { "id": "task-management", "title": "CRUD task, lọc, tìm kiếm", "status": "todo", "doc": "docs/features/task-management.md", "code": [] }
+  ]
+}
