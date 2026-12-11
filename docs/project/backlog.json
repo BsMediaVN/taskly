@@ -1,8 +1,40 @@
 {
   "project": "taskly",
   "modules": [
-    { "id": "auth", "title": "Đăng nhập", "status": "todo", "doc": "docs/features/auth.md", "code": [] },
-    { "id": "workspace-and-members", "title": "Workspace, mời member", "status": "todo", "doc": "docs/features/workspace-and-members.md", "code": [] },
-    { "id": "task-management", "title": "CRUD task, lọc, tìm kiếm", "status": "todo", "doc": "docs/features/task-management.md", "code": [] }
+    {
+      "id": "auth",
+      "title": "Đăng nhập JWT (access + refresh)",
+      "status": "todo",
+      "doc": "docs/features/auth.md",
+      "code": []
+    },
+    {
+      "id": "admin",
+      "title": "Quản trị: người dùng, workspace toàn hệ thống, phân quyền 2 tầng",
+      "status": "todo",
+      "doc": "docs/features/admin.md",
+      "code": []
+    },
+    {
+      "id": "workspace-and-members",
+      "title": "Workspace, mời member",
+      "status": "todo",
+      "doc": "docs/features/workspace-and-members.md",
+      "code": []
+    },
+    {
+      "id": "task-management",
+      "title": "CRUD task, lọc, tìm kiếm",
+      "status": "todo",
+      "doc": "docs/features/task-management.md",
+      "code": []
+    },
+    {
+      "id": "notifications",
+      "title": "Thông báo tự động in-app, nhắc deadline (BullMQ)",
+      "status": "todo",
+      "doc": "docs/features/notifications.md",
+      "code": []
+    }
   ]
 }

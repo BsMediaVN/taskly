@@ -1,7 +1,8 @@
 # Taskly
 
-App quản lý công việc cho team nhỏ: workspace, thành viên, task (trạng thái, người nhận, deadline).
-Stack: Next.js (App Router) + TypeScript · PostgreSQL + Prisma · Better Auth · Tailwind + shadcn/ui · Zod · Vitest + Playwright.
+App quản lý công việc cho ~100 nhân sự: workspace, thành viên, task (trạng thái, người nhận, deadline), thông báo tự động.
+Stack: monorepo — `apps/web` Next.js (App Router) + Tailwind + shadcn/ui · `apps/api` Node.js NestJS (HTTP + worker) · PostgreSQL + Prisma · BullMQ + Redis (queue) · JWT auth · Zod (`packages/shared`) · Vitest + Playwright.
+Kiến trúc: docs/architecture/system-architecture.md
 
 ## Lệnh
 npm run dev          # chạy local
